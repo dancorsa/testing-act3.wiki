@@ -66,13 +66,13 @@ Ambos enums tienen 100% de cobertura de clases. Los valores no utilizados direct
 > **Instrucción:** Abrir `target/site/jacoco/index.html` en el navegador, tomar captura de pantalla del resumen principal y adjuntarla aquí.
 
 ```
-<img width="1117" height="182" alt="image" src="https://github.com/user-attachments/assets/0be506f2-3d36-4675-baec-52d631fb3217" />
+<img width="1100" height="175" alt="jacoco-resumen" src="https://github.com/user-attachments/assets/b5322b5d-3a33-435d-af5d-bb36ac61ec41" />
 ```
 
 Para el paquete `edu.unisabana.tyvs.domain.service`:
 
 ```
-[Insertar captura de pantalla del detalle del paquete — Registry.java]
+<img width="859" height="175" alt="jacoco-registry" src="https://github.com/user-attachments/assets/2f6f0786-78d4-4ba5-ba5b-c08308eab98c" />
 ```
 
 ---
