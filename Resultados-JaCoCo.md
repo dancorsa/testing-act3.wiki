@@ -65,15 +65,15 @@ Ambos enums tienen 100% de cobertura de clases. Los valores no utilizados direct
 
 > **Instrucción:** Abrir `target/site/jacoco/index.html` en el navegador, tomar captura de pantalla del resumen principal y adjuntarla aquí.
 
-```
+
 ![jacoco-resumen](https://github.com/user-attachments/assets/b5322b5d-3a33-435d-af5d-bb36ac61ec41)
-```
+
 
 Para el paquete `edu.unisabana.tyvs.domain.service`:
 
-```
+
 <img width="859" height="175" alt="jacoco-registry" src="https://github.com/user-attachments/assets/2f6f0786-78d4-4ba5-ba5b-c08308eab98c" />
-```
+
 
 ---
 
